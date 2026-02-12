@@ -1,0 +1,64 @@
+
+/* INPUT WRAPPER */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border-radius: 999px;
+  padding: 6px 7px;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* INPUT FIELD */
+.input-wrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-size: 14px;
+  padding: 5px 10px;
+  color: #374151;
+}
+
+.input-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+/* SEND BUTTON */
+#sendButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: linear-gradient(135deg, #f9a8d4, #c084fc);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* ICON */
+#sendButton svg {
+  height: 16px;
+}
+
+#sendButton svg path {
+  stroke: white;
+}
+
+/* HOVER */
+#sendButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(192, 132, 252, 0.4);
+}
+
+/* ACTIVE (click feel) */
+#sendButton:active {
+  transform: scale(0.95);
+}

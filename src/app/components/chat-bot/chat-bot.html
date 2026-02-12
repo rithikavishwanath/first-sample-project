@@ -1,0 +1,13 @@
+<div class="chat-bot">
+  <div class="header">
+    <app-header></app-header>
+  </div>
+  <div class="body" #chatBody>
+    @for (mgs of messages; track $index) {
+      <app-message [text]="mgs.text" [time]="mgs.time" [type]="mgs.type"></app-message>
+    }
+  </div>
+  <div class="prompt">
+    <app-prompt (sendMessage)="onSendMessage($event)"></app-prompt>
+  </div>
+</div>

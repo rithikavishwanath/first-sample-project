@@ -1,0 +1,68 @@
+.message-wrapper {
+  display: flex;
+  margin: 8px 0;
+}
+
+/* Incoming (bot / other person) */
+.message-wrapper.bot {
+  justify-content: flex-start;
+}
+
+.message-wrapper.bot .message-bubble {
+  background-color: #FCE7F3;
+  color: #4A044E;
+  border-top-left-radius: 4px;
+}
+
+/* Outgoing (you) */
+.message-wrapper.user {
+  justify-content: flex-end;
+}
+
+.message-wrapper.user .message-bubble {
+  background-color: #E9D5FF;
+  color: #3B0764;
+  border-top-right-radius: 4px;
+}
+
+.message-bubble {
+  max-width: 70%;
+  padding: 6px 14px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.message-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+
+.time {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  text-align: right;
+  opacity: 0.6;
+}
+
+.heart {
+  bottom: 20px;
+  font-size: 16px;
+  border-radius: 50%;
+  padding: 1px 5px;
+}
+
+
+@keyframes pop {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}

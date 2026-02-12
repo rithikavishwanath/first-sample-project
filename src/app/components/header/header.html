@@ -1,0 +1,24 @@
+<div class="header">
+  <!-- LEFT -->
+  <a routerLink="">
+    <div class="header-left">
+      <div class="avatar">🩷</div>
+      <div class="title">
+        <h3>PinkBot</h3>
+        <span class="status">online</span>
+      </div>
+    </div>
+  </a>
+
+  <!-- RIGHT -->
+  <div>
+    <a routerLink="/profile">
+      <div class="header-right">
+        <div class="user-chip">
+          <span class="user-name">{{ this.userService.getName() }}</span>
+          <div class="user-avatar">✨</div>
+        </div>
+      </div>
+    </a>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+<app-header></app-header>
+<div class="profile">
+  <div class="profile-image">
+    <span>🤖</span>
+  </div>
+
+  <div class="profile-info">
+    @if (!isEditing) {
+      <h2>{{ userService.userName }}</h2>
+    } @else {
+      <input
+        #nameInput
+        type="text"
+        name=""
+        id=""
+        (keyup.enter)="saveName(nameInput)"
+        (blur)="saveName(nameInput)"
+      />
+    }
+
+    <button class="edit-btn" (click)="startEdit()">✏️</button>
+  </div>
+</div>
