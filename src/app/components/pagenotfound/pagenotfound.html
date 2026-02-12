@@ -1,4 +1,6 @@
 <p>page not found🫡</p>
-<a routerLink="">Go to home 🛖</a>
+<a routerLink="" [queryParams]="{ message: 'i came backfrom the pagenotfoundpage', type: 'bot' }">
+  Go to home 🛖
+</a>
 
 <button class="home-button" (click)="goToChatBot()">🛖</button>
